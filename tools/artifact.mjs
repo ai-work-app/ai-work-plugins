@@ -5,9 +5,10 @@ import path from 'node:path';
 export const digest = bytes => createHash('sha256').update(bytes).digest('hex');
 export const validId = id => typeof id==='string' && /^[A-Za-z0-9_-]+$/.test(id);
 export const validCommit = id => typeof id==='string' && /^(?:[0-9a-f]{40}|[0-9a-f]{64})$/.test(id);
+export const organizations={cnb:'gingerman_test',github:'ai-work-app'};
 export const origins = {
-  cnb:'https://cnb.cool/ai-work-app/ai-work-plugins.git',
-  github:'https://github.com/ai-work-app/ai-work-plugins.git'
+  cnb:'https://cnb.cool/'+organizations.cnb+'/ai-work-plugins.git',
+  github:'https://github.com/'+organizations.github+'/ai-work-plugins.git'
 };
 export function relativeFile(root, file){
   const rel=path.relative(root,path.resolve(root,file));
