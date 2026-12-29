@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": "markdown-equation-assistant",
+    "name": "Markdown-Latex Assistant",
+    "description": "Markdown 公式编号、引用补全和悬停预览，TeX 自定义命令、引用和文字着色。处理当前及嵌入文档，可按需读取引用笔记，只读校验宿主组件，不联网或启动外部进程。",
+    "license": "MIT",
+    "cnb": "https://cnb.cool/liyx256/Markdown-Latex-Assistant",
+    "release": {
+      "version": "0.7.1",
+      "hash": "246f2fe25891aa355f1385b2c37a66cb4832b9b85b814428c10ee23830c63ada",
+      "review": "e21bd64e58322e160bb902d8dc2d70a89f6ca2b49a977f66e5ba16b91187fdbd",
+      "summary": "可复现构建一致。规则扫描 45 个文件，记录 22 项提示，其中 2 项需重点核对。自动审核通过。",
+      "sources": {
+        "cnb": {
+          "url": "https://cnb.cool/liyx256/Markdown-Latex-Assistant",
+          "commit": "663b2b3f759ebce48e0c0b76667f8beff201e39b"
+        }
+      },
+      "approvedAt": "2026-12-29T14:45:39.684Z"
+    }
+  }
+]

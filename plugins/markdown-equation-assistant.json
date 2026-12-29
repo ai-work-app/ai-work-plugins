@@ -1,0 +1,7 @@
+{
+  "id": "markdown-equation-assistant",
+  "name": "Markdown-Latex Assistant",
+  "description": "Markdown 公式编号、引用补全和悬停预览，TeX 自定义命令、引用和文字着色。处理当前及嵌入文档，可按需读取引用笔记，只读校验宿主组件，不联网或启动外部进程。",
+  "license": "MIT",
+  "cnb": "https://cnb.cool/liyx256/Markdown-Latex-Assistant"
+}
