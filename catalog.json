@@ -1,5 +1,47 @@
 [
   {
+    "id": "antigravity-assistant",
+    "name": "Antigravity Assistant",
+    "description": "在独立标签中用 Antigravity 阅读文献、核对来源和编辑笔记。访问选区、授权文件、会话与应用设置，保存历史和收藏。启动 agy、PDF 提取器和工具进程，可联网发送上下文、执行命令，项目模式可写入笔记。 适用于 macOS 15 及以上的 Apple Silicon 设备。",
+    "license": "MIT",
+    "cnb": "https://cnb.cool/Maxwell-AI-Work/antigravity-assistant",
+    "firstListedAt": "2026-12-30T14:01:12.370Z",
+    "release": {
+      "version": "0.6.1",
+      "hash": "3e720169fa91ed232b7b6423ae042dfe34fceb94252f5623ac71f7b67bc8a65c",
+      "review": "502ea5b1aef81bc46dce66f813a8c583016e263c305156419ef3a561edb71263",
+      "summary": "可复现构建一致。规则扫描 181 个文件，记录 305 项提示，其中 80 项需重点核对。自动审核通过。",
+      "sources": {
+        "cnb": {
+          "url": "https://cnb.cool/Maxwell-AI-Work/antigravity-assistant",
+          "commit": "4299496b07ab15e06b50300c3991421928dfd2bb"
+        }
+      },
+      "approvedAt": "2026-12-30T14:01:11.759Z"
+    }
+  },
+  {
+    "id": "codex-assistant",
+    "name": "Codex Assistant",
+    "description": "在独立标签中使用本机 Codex 讨论 PDF、引用笔记和编辑项目。访问选区、授权文件、会话与应用设置，保存历史索引和收藏。启动 Codex CLI、PDF 提取器和工具进程，可联网发送上下文、执行命令，默认允许项目编辑。 适用于 macOS 15 及以上的 Apple Silicon 设备。",
+    "license": "MIT",
+    "cnb": "https://cnb.cool/Maxwell-AI-Work/codex-assistant",
+    "firstListedAt": "2026-12-30T14:01:12.370Z",
+    "release": {
+      "version": "0.7.1",
+      "hash": "d4a1ab3ad73d4a51e9ac6af73d20ed829e7736416ac0a499f3c10c901d33646e",
+      "review": "d83892f754aebb3bf2d97b07ac3afec242c142e1f8712c150a027ff62034f21a",
+      "summary": "可复现构建一致。规则扫描 169 个文件，记录 263 项提示，其中 68 项需重点核对。自动审核通过。",
+      "sources": {
+        "cnb": {
+          "url": "https://cnb.cool/Maxwell-AI-Work/codex-assistant",
+          "commit": "a5641a40af532712fe02780cc8361e4975e01ce3"
+        }
+      },
+      "approvedAt": "2026-12-30T14:01:06.278Z"
+    }
+  },
+  {
     "id": "markdown-equation-assistant",
     "name": "Markdown-Latex Assistant",
     "description": "Markdown 公式编号、引用补全和悬停预览，TeX 自定义命令、引用和文字着色。处理当前及嵌入文档，可按需读取引用笔记，只读校验宿主组件，不联网或启动外部进程。",
@@ -18,6 +60,27 @@
         }
       },
       "approvedAt": "2026-12-30T10:15:48.980Z"
+    }
+  },
+  {
+    "id": "pdf-scholar",
+    "name": "PDF Scholar",
+    "description": "阅读、批注 PDF，定位引文，框选公式并关联笔记。读取所选文档、选区和应用设置，保存阅读记录、附件与笔记。调用本地 PDFKit、可选 Python 和钥匙串助手，使用识别功能时可向配置的 Agent 或视觉服务发送选区。 适用于 macOS 15 及以上的 Apple Silicon 设备。",
+    "license": "MIT",
+    "cnb": "https://cnb.cool/Maxwell-AI-Work/pdf-scholar",
+    "firstListedAt": "2026-12-30T14:01:12.370Z",
+    "release": {
+      "version": "0.1.31",
+      "hash": "494f99a7243725a087904df1f6ccddaa5418e485e04d614262c4af47353bb397",
+      "review": "0558b802c8c83ced8f720375a32e4df1566a76a7afbade5b3ef51b6ab904a99d",
+      "summary": "可复现构建一致。规则扫描 106 个文件，记录 195 项提示，其中 55 项需重点核对。自动审核通过。",
+      "sources": {
+        "cnb": {
+          "url": "https://cnb.cool/Maxwell-AI-Work/pdf-scholar",
+          "commit": "595c4b97c6272d14a683e7ead44c4cb7dd726840"
+        }
+      },
+      "approvedAt": "2026-12-30T14:01:00.731Z"
     }
   }
 ]

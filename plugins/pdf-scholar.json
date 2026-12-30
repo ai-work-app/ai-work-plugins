@@ -1,0 +1,7 @@
+{
+  "id": "pdf-scholar",
+  "name": "PDF Scholar",
+  "description": "阅读、批注 PDF，定位引文，框选公式并关联笔记。读取所选文档、选区和应用设置，保存阅读记录、附件与笔记。调用本地 PDFKit、可选 Python 和钥匙串助手，使用识别功能时可向配置的 Agent 或视觉服务发送选区。 适用于 macOS 15 及以上的 Apple Silicon 设备。",
+  "license": "MIT",
+  "cnb": "https://cnb.cool/Maxwell-AI-Work/pdf-scholar"
+}

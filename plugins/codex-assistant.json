@@ -1,0 +1,7 @@
+{
+  "id": "codex-assistant",
+  "name": "Codex Assistant",
+  "description": "在独立标签中使用本机 Codex 讨论 PDF、引用笔记和编辑项目。访问选区、授权文件、会话与应用设置，保存历史索引和收藏。启动 Codex CLI、PDF 提取器和工具进程，可联网发送上下文、执行命令，默认允许项目编辑。 适用于 macOS 15 及以上的 Apple Silicon 设备。",
+  "license": "MIT",
+  "cnb": "https://cnb.cool/Maxwell-AI-Work/codex-assistant"
+}
