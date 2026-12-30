@@ -49,17 +49,17 @@
     "cnb": "https://cnb.cool/liyx256/Markdown-Latex-Assistant",
     "firstListedAt": "2026-12-29T14:45:40.000Z",
     "release": {
-      "version": "0.7.4",
-      "hash": "37a8fd67d38ba2675155956f0104007abadf6aedfbf707979508a5057adc7d51",
-      "review": "a80de44381b019e3cf80e8f7835b66ae6a2fb7ce7dbaebabb1211d850e4f936c",
-      "summary": "可复现构建一致。规则扫描 49 个文件，记录 26 项提示，其中 2 项需重点核对。自动审核通过。",
+      "version": "0.8.0",
+      "hash": "0e8b5fb6cf737a333e16da0a5b50d6ab95f3d38ac1acc1434e6d506f2190268e",
+      "review": "0dbb388ce30d7e14151f0e3d9cbb11c30776b7a818b8ecb6a56e7e0a7e043351",
+      "summary": "可复现构建一致。规则扫描 59 个文件，记录 36 项提示，其中 2 项需重点核对。自动审核通过。",
       "sources": {
         "cnb": {
           "url": "https://cnb.cool/liyx256/Markdown-Latex-Assistant",
-          "commit": "40bd5f67a52f9cf8f0d5063306652fc3783432c5"
+          "commit": "1fb4033bf44ed4a20a18ff44e38c88883494238b"
         }
       },
-      "approvedAt": "2026-12-30T10:15:48.980Z"
+      "approvedAt": "2026-12-30T16:45:31.805Z"
     }
   },
   {
