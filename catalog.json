@@ -6,17 +6,17 @@
     "license": "MIT",
     "cnb": "https://cnb.cool/liyx256/Markdown-Latex-Assistant",
     "release": {
-      "version": "0.7.1",
-      "hash": "246f2fe25891aa355f1385b2c37a66cb4832b9b85b814428c10ee23830c63ada",
-      "review": "e21bd64e58322e160bb902d8dc2d70a89f6ca2b49a977f66e5ba16b91187fdbd",
+      "version": "0.7.2",
+      "hash": "a4dda20bd3a69ce24010bbdbb38a49dfb16115b1a9b196b2c2a8f06bdcd816d4",
+      "review": "7924fe25ffb4b29e1e9d5f9db4804c910419dbe31712cbeae0e93261a6fe644b",
       "summary": "可复现构建一致。规则扫描 45 个文件，记录 22 项提示，其中 2 项需重点核对。自动审核通过。",
       "sources": {
         "cnb": {
           "url": "https://cnb.cool/liyx256/Markdown-Latex-Assistant",
-          "commit": "663b2b3f759ebce48e0c0b76667f8beff201e39b"
+          "commit": "f6fd3794a6d4d9ec1ca4092cb428955007bebb91"
         }
       },
-      "approvedAt": "2026-12-29T14:45:39.684Z"
+      "approvedAt": "2026-12-30T04:15:51.113Z"
     }
   }
 ]
