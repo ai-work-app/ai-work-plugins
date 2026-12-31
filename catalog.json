@@ -44,22 +44,22 @@
   {
     "id": "markdown-equation-assistant",
     "name": "Markdown-Latex Assistant",
-    "description": "Markdown 公式编号、引用补全和悬停预览，TeX 自定义命令、引用和文字着色。处理当前及嵌入文档，可按需读取引用笔记，只读校验宿主组件，不联网或启动外部进程。",
+    "description": "在 Markdown 和 LaTeX 中自动为公式编号，悬停预览引用，按 Ctrl + 滚轮缩放文档。支持 Markdown 引用补全与跳转、TeX 章节与附录编号、期刊模板识别、自定义命令预览和文字着色。处理当前及嵌入文档，按需读取引用笔记和本地模板，在本机保存缩放偏好。运行时不联网，不启动外部进程。",
     "license": "MIT",
     "cnb": "https://cnb.cool/liyx256/Markdown-Latex-Assistant",
     "firstListedAt": "2026-12-29T14:45:40.000Z",
     "release": {
-      "version": "0.8.0",
-      "hash": "0e8b5fb6cf737a333e16da0a5b50d6ab95f3d38ac1acc1434e6d506f2190268e",
-      "review": "0dbb388ce30d7e14151f0e3d9cbb11c30776b7a818b8ecb6a56e7e0a7e043351",
+      "version": "0.8.1",
+      "hash": "1bba11fe761b803f4cf15dd341160246393101b14d19b46969f28410999eff7f",
+      "review": "f458a8f26749c10faf4fc0d35ecfc8211f96832a90ada187eb19958bb654ded4",
       "summary": "可复现构建一致。规则扫描 59 个文件，记录 36 项提示，其中 2 项需重点核对。自动审核通过。",
       "sources": {
         "cnb": {
           "url": "https://cnb.cool/liyx256/Markdown-Latex-Assistant",
-          "commit": "1fb4033bf44ed4a20a18ff44e38c88883494238b"
+          "commit": "b1765c3d7703bd1ab8aee94259ecceede7e87eca"
         }
       },
-      "approvedAt": "2026-12-30T16:45:31.805Z"
+      "approvedAt": "2026-12-31T17:15:42.270Z"
     }
   },
   {

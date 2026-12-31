@@ -1,7 +1,7 @@
 {
   "id": "markdown-equation-assistant",
   "name": "Markdown-Latex Assistant",
-  "description": "Markdown 公式编号、引用补全和悬停预览，TeX 自定义命令、引用和文字着色。处理当前及嵌入文档，可按需读取引用笔记，只读校验宿主组件，不联网或启动外部进程。",
+  "description": "在 Markdown 和 LaTeX 中自动为公式编号，悬停预览引用，按 Ctrl + 滚轮缩放文档。支持 Markdown 引用补全与跳转、TeX 章节与附录编号、期刊模板识别、自定义命令预览和文字着色。处理当前及嵌入文档，按需读取引用笔记和本地模板，在本机保存缩放偏好。运行时不联网，不启动外部进程。",
   "license": "MIT",
   "cnb": "https://cnb.cool/liyx256/Markdown-Latex-Assistant"
 }
