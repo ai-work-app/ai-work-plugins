@@ -70,17 +70,17 @@
     "cnb": "https://cnb.cool/Maxwell-AI-Work/pdf-scholar",
     "firstListedAt": "2026-12-30T14:01:12.370Z",
     "release": {
-      "version": "0.1.31",
-      "hash": "494f99a7243725a087904df1f6ccddaa5418e485e04d614262c4af47353bb397",
-      "review": "0558b802c8c83ced8f720375a32e4df1566a76a7afbade5b3ef51b6ab904a99d",
-      "summary": "可复现构建一致。规则扫描 106 个文件，记录 195 项提示，其中 55 项需重点核对。自动审核通过。",
+      "version": "0.2.1",
+      "hash": "21abc089369f312ed353b7dde19ea8a90aff2c82a0b28fa0774f5a147bef4d06",
+      "review": "af1e4bf98e3576e917b98cfacae7d42824e11e6f5acf8cf2ee8fcc6044d33843",
+      "summary": "可复现构建一致。规则扫描 125 个文件，记录 204 项提示，其中 55 项需重点核对。自动审核通过。",
       "sources": {
         "cnb": {
           "url": "https://cnb.cool/Maxwell-AI-Work/pdf-scholar",
-          "commit": "595c4b97c6272d14a683e7ead44c4cb7dd726840"
+          "commit": "5e3ca243b177cf80edc801e092c46e72cfb1b40c"
         }
       },
-      "approvedAt": "2026-12-30T14:01:00.731Z"
+      "approvedAt": "2027-01-01T10:15:37.775Z"
     }
   }
 ]
